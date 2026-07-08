@@ -1,0 +1,10 @@
+benchmarks:
+  primary: "515800"
+  alternatives:
+    - "510300"
+    - "510500"
+    - "588000"
+    - "510050"
+benchmark_mode: "single"
+# options: single, multi
+

@@ -1,0 +1,33 @@
+etf_pool:
+  - code: "515880"
+    name: "ETF 515880"
+    exchange: "SSE"
+    industry: "technology"
+    category: "tech"
+    is_active: true
+    start_date: "2020-01-01"
+    notes: "User-configured candidate ETF."
+  - code: "588030"
+    name: "ETF 588030"
+    exchange: "SSE"
+    industry: "technology"
+    category: "tech"
+    is_active: true
+    start_date: "2020-01-01"
+    notes: "User-configured candidate ETF."
+  - code: "159530"
+    name: "ETF 159530"
+    exchange: "SZSE"
+    industry: "technology"
+    category: "tech"
+    is_active: true
+    start_date: "2020-01-01"
+    notes: "User-configured candidate ETF. This code is listed on SZSE, not SSE."
+  - code: "588200"
+    name: "科创芯片ETF嘉实"
+    exchange: "SSE"
+    industry: "technology"
+    category: "tech"
+    is_active: true
+    start_date: "2020-01-01"
+    notes: "Added from AkShare/Eastmoney spot snapshot."

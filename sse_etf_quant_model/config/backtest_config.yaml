@@ -1,0 +1,20 @@
+rebalance_frequency: "monthly"
+# options: weekly, monthly
+signal_model: "baseline"
+# options: baseline, walk_forward_tree
+walk_forward_min_train_days: 252
+top_n_etfs: 3
+weighting_method: "score_weighted"
+# options: equal_weight, volatility_inverse, score_weighted
+max_single_etf_weight: 0.20
+max_industry_weight: 0.50
+max_total_equity_weight: 0.80
+transaction_cost_bps: 3.0
+slippage_bps: 2.0
+allow_cash_position: true
+cash_asset_code: "CASH"
+benchmark_code: "515800"
+min_amount_avg_20d: 10000000
+max_volatility_60d: 0.45
+max_drawdown_60d: 0.35
+max_abs_premium_discount_rate: 0.05

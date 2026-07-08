@@ -1,0 +1,87 @@
+prediction_horizons: [7, 30, 60]
+model_type: "random_forest"
+# options: random_forest, lightgbm, xgboost, ranking, baseline
+target_type: "excess_return"
+# options: absolute_return, excess_return, ranking
+train_start_date: "2020-01-01"
+train_end_date: null
+validation_method: "walk_forward"
+random_seed: 42
+top_quantile: 0.3
+feature_list:
+  - return_5d
+  - return_20d
+  - return_60d
+  - return_120d
+  - volatility_20d
+  - volatility_60d
+  - downside_volatility_20d
+  - downside_volatility_60d
+  - max_drawdown_60d
+  - max_drawdown_120d
+  - ma_20_distance
+  - ma_60_distance
+  - ma_120_distance
+  - price_position_60d
+  - price_position_120d
+  - amount_avg_20d
+  - amount_avg_60d
+  - amount_change_20d
+  - amount_change_60d
+  - volume_change_20d
+  - volume_change_60d
+  - shares_change_20d
+  - shares_change_60d
+  - premium_discount_rate
+  - excess_return_20d
+  - excess_return_60d
+  - excess_return_120d
+  - relative_strength_slope_20d
+  - relative_strength_slope_60d
+  - beta_to_benchmark_60d
+  - correlation_to_benchmark_60d
+  - relative_drawdown_60d
+  - rsi_6
+  - rsi_14
+  - macd_dif
+  - macd_dea
+  - macd_hist
+  - bollinger_percent_b
+  - bollinger_bandwidth
+  - atr_14
+  - atr_ratio_14
+  - kdj_k
+  - kdj_d
+  - kdj_j
+  - trend_consistency_20d
+  - pv_amount_ratio_20d
+  - pv_amount_zscore_20d
+  - pv_price_up_volume_up
+  - pv_price_up_volume_down
+  - pv_price_down_volume_up
+  - pv_price_down_volume_down
+  - pv_high_volume_up_risk
+  - pv_low_volume_selloff_reversal_watch
+  - pv_high_shrink_up_warning
+  - pv_low_shrink_down_exhaustion_watch
+  - pv_sideways_shrink_20d
+  - pv_breakout_up_volume_confirm
+  - pv_breakdown_down_volume_confirm
+  - pv_low_volume_breakout_warning
+  - pv_low_volume_breakdown_warning
+  - pv_obv_slope_20d
+  - pv_vpt_slope_20d
+  - pv_money_flow_balance_20d
+  - pv_confirmation_score
+  - rank_return_20d_in_industry
+  - rank_return_60d_in_industry
+  - rank_volatility_60d_in_industry
+  - rank_amount_change_20d_in_industry
+  - industry_momentum_score
+  - valuation_score
+  - llm_policy_score
+  - llm_news_sentiment_score
+  - llm_industry_prosperity_score
+  - llm_risk_score
+  - llm_theme_heat_score
+  - llm_crowding_warning_score

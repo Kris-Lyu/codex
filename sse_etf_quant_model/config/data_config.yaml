@@ -1,0 +1,18 @@
+data_source: "local_file"
+# options: local_file, akshare, mock
+fallback_to_mock: true
+raw_data_dir: "data/raw"
+processed_data_dir: "data/processed"
+start_date: "2020-01-01"
+end_date: null
+adjust: ""
+# AkShare ETF history adjustment options are left vendor-specific.
+# Keep blank for unadjusted MVP research data unless your data policy says otherwise.
+cache_enabled: true
+cache_format: "csv"
+# options: csv, parquet
+quality_report_path: "reports/data_quality_report.csv"
+quality_summary_path: "reports/data_quality_summary.md"
+fetch_error_path: "reports/data_fetch_errors.txt"
+max_missing_ratio: 0.20
+max_abs_daily_return: 0.20

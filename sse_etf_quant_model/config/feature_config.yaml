@@ -1,0 +1,27 @@
+return_windows: [5, 20, 60, 120]
+volatility_windows: [20, 60]
+moving_average_windows: [20, 60, 120]
+drawdown_windows: [60, 120]
+benchmark_relative_windows: [20, 60, 120]
+liquidity_windows: [20, 60]
+price_position_windows: [60, 120]
+annualization_days: 252
+technical:
+  rsi_windows: [6, 14]
+  bollinger_window: 20
+  macd_fast: 12
+  macd_slow: 26
+  macd_signal: 9
+  atr_window: 14
+  kdj_window: 9
+price_volume:
+  volume_window: 20
+  position_window: 60
+  breakout_window: 20
+  price_change_threshold: 0.002
+  volume_expand_ratio: 1.25
+  volume_shrink_ratio: 0.75
+  high_position_threshold: 0.8
+  low_position_threshold: 0.2
+  extreme_volume_ratio: 2.0
+  sideways_range_threshold: 0.08

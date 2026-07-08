@@ -1,0 +1,17 @@
+volatility_20d_warning: 0.45
+volatility_20d_critical: 0.65
+volatility_60d_warning: 0.40
+volatility_60d_critical: 0.60
+drawdown_60d_warning: 0.15
+drawdown_60d_critical: 0.25
+amount_avg_20d_warning: 50000000
+amount_avg_20d_critical: 10000000
+single_day_abs_return_warning: 0.08
+single_day_abs_return_critical: 0.12
+premium_discount_abs_warning: 0.02
+premium_discount_abs_critical: 0.05
+trend_reversal_20d_threshold: -0.05
+trend_reversal_60d_threshold: 0.10
+benchmark_underperform_20d_warning: -0.03
+benchmark_underperform_60d_warning: -0.05
+
